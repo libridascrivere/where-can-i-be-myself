@@ -1,0 +1,19 @@
+{
+  "name": "Where Can I Be Myself",
+  "short_name": "Be Myself",
+  "description": "Where Can I Be Myself — A Studio B. Project",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a3a52",
+  "theme_color": "#2b506d",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
